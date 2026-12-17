@@ -1,0 +1,6 @@
+{
+  "name": "Haweter Omega Kernel - Cicada 3301 Runic Execution Studio",
+  "description": "Native execution environment, deterministic lexer, quantum AST parser, and Ring 0 hardware simulator for the 29-Runic Haweter Omega language.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
